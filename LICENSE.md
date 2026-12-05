@@ -1,3 +1,6 @@
+This licence covers Anthem for Windows and Anthem for Mac releases before 1.3.0. Anthem for Mac 1.3.0 and later is
+licensed under MIT or Apache-2.0: see https://github.com/Rtnkr/anthem-source.
+
 Required Notice: Copyright © 2026 Ratnakar Boddu (https://github.com/Rtnkr/anthem)
 
 # PolyForm Strict License 1.0.0

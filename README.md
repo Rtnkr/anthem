@@ -94,9 +94,10 @@ and PDF/PowerPoint import are coming in later releases.
 4. Plan the service: choose the date at the top of the sidebar and add songs, slides and scripture with **+**.
 5. Press **Listen**, read a verse aloud, and watch it appear.
 
-**Bibles.** Anthem includes the public-domain King James Version. To add more, put Zefania XML, OpenSong XML or
-MyBible files in **Documents › Anthem Bibles**, or choose a folder in **Settings → Scripture**. Please use only
-translations your church is licensed to use.
+**Bibles.** Anthem includes the public-domain King James Version; from 1.3.0 the Mac app also includes the World
+English Bible, Berean Standard Bible, American Standard Version and the Telugu Indian Revised Version. To add more, put
+Zefania XML, OpenSong XML or MyBible files in **Documents › Anthem Bibles**, or choose a folder in
+**Settings → Scripture**. Please use only translations your church is licensed to use.
 
 **AI assistant (Mac).** Ask Claude to import songs, design announcement slides or set the service order:
 [two-minute setup](docs/AI-ASSISTANT.md).
@@ -115,14 +116,17 @@ to download its speech models and to check for updates. Details: [PRIVACY.md](PR
 
 ## License
 
-Anthem is licensed under the [PolyForm Strict License 1.0.0](LICENSE.md). In short (the licence text is what counts):
-churches, charities, schools and individuals may download and use Anthem free of charge. You may not modify it,
-redistribute the installer or sell it. Download it only from this page.
+**Anthem for Mac is open source** from version 1.3.0, under the MIT or Apache-2.0 licence, at your option. The source
+code is at [Rtnkr/anthem-source](https://github.com/Rtnkr/anthem-source).
+
+**Anthem for Windows**, and Mac releases before 1.3.0, are licensed under the [PolyForm Strict License 1.0.0](LICENSE.md).
+In short (the licence text is what counts): churches, charities, schools and individuals may download and use them free
+of charge, but may not modify them, redistribute the installer or sell them.
 
 "Anthem" and the Anthem icon identify this software; please don't use them for another product. Bible translations,
 songs and media you add stay yours or their owners', and you are responsible for licences to use them. Anthem includes
 open-source components; their notices ship with the app (Help › Licence & Acknowledgements).
 
-Need terms for other uses, such as a commercial or redistribution licence? Ask in [Discussions](https://github.com/Rtnkr/anthem/discussions).
+Need other terms for the Windows app? Ask in [Discussions](https://github.com/Rtnkr/anthem/discussions).
 
 <p align="center"><sub>Made for the local church. Soli Deo gloria.</sub></p>
