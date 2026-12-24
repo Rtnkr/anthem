@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/Rtnkr/anthem/releases/latest/download/Anthem-Mac.dmg"><b>Download for Mac</b></a> ·
-  <a href="https://github.com/Rtnkr/anthem/releases/latest/download/Anthem-Windows-x64.exe"><b>Download for Windows</b></a> ·
+  <a href="https://github.com/Rtnkr/anthem/releases/download/v1.1.0/Anthem-Setup-1.1.0-x64.exe"><b>Download for Windows</b></a> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="https://github.com/Rtnkr/anthem/discussions">Community</a>
 </p>
@@ -75,7 +75,7 @@ media from one calm, keyboard-first window.
 | | |
 |---|---|
 | **Mac** | [Anthem-Mac.dmg](https://github.com/Rtnkr/anthem/releases/latest/download/Anthem-Mac.dmg) · macOS 14 Sonoma or later · Apple silicon or Intel |
-| **Windows** | [Anthem-Windows-x64.exe](https://github.com/Rtnkr/anthem/releases/latest/download/Anthem-Windows-x64.exe) · Windows 10 or 11, 64-bit |
+| **Windows** | [Anthem-Setup-1.1.0-x64.exe](https://github.com/Rtnkr/anthem/releases/download/v1.1.0/Anthem-Setup-1.1.0-x64.exe) · Windows 10 or 11, 64-bit |
 
 Apple silicon is recommended for listening on a Mac. On Windows, Telugu listening, NDI, the phone remote, sermon notes
 and PDF/PowerPoint import are coming in later releases.
