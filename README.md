@@ -39,7 +39,8 @@ media from one calm, keyboard-first window.
   along: *"verse 9"*, *"verses 10 to 13"*, *"next verse"*.
 - Switches translation by voice: *"read it in the NIV"*, *"put this in Telugu"*.
 - Understands Telugu sermons on the Mac with its own on-device Telugu model.
-- Speech recognition runs on your computer. Nothing from your service leaves the building.
+- Speech recognition runs on your computer. Nothing from your service leaves the building
+  unless you turn on an AI assistant.
 
 **Built for the person at the desk**
 - Selected and Program side by side, with the other screens (stage, stream) previewed underneath.
@@ -99,7 +100,7 @@ English Bible, Berean Standard Bible, American Standard Version and the Telugu I
 Zefania XML, OpenSong XML or MyBible files in **Documents › Anthem Bibles**, or choose a folder in
 **Settings → Scripture**. Please use only translations your church is licensed to use.
 
-**AI assistant (Mac).** Ask Claude to import songs, design announcement slides or set the service order:
+**AI assistant (Mac).** Use Ask Anthem inside the app, or connect Claude, Codex or Antigravity, to import songs, design announcement slides or set the service order:
 [two-minute setup](docs/AI-ASSISTANT.md).
 
 ## Community and support
@@ -112,7 +113,7 @@ Zefania XML, OpenSong XML or MyBible files in **Documents › Anthem Bibles**, o
 ## Privacy
 
 No account, no analytics, no tracking. Speech is recognised on your computer and stays there. Anthem goes online only
-to download its speech models and to check for updates. Details: [PRIVACY.md](PRIVACY.md).
+to download its speech models and to check for updates, unless you turn on an AI assistant. Details: [PRIVACY.md](PRIVACY.md).
 
 ## License
 

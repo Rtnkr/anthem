@@ -1,18 +1,32 @@
 # Anthem + an AI assistant — one-page guide
 
-Ask Claude (or any MCP-capable assistant) to build your Sunday: songs, announcement graphics, the service order, even driving the screens. Everything runs on your Mac; Anthem talks to the assistant locally, nothing is uploaded by Anthem.
+Ask an AI assistant to build your Sunday: songs, announcement graphics, the service order, even driving the screens. (Mac only for now; needs Anthem 1.4 or later.)
+
+Anthem always asks you before an assistant changes the screens, replaces a service or deletes something.
 
 ## 1. Set up (once, ~2 minutes)
 
-1. Install **Anthem** on your Mac and open it once. (Mac only for now.)
-2. **Settings ▸ Remote control → ON** (the assistant uses the same local connection as the phone remote).
-3. Tell your assistant where the connector is:
-   - **Claude Code:** `claude mcp add anthem /Applications/Anthem.app/Contents/MacOS/anthem-mcp`
+### Inside Anthem: Ask Anthem
+
+1. Install [Claude Code](https://claude.com/claude-code) and sign in with your own Claude account.
+2. In Anthem, click the **sparkles** button in the toolbar, read what is shared, and click **Turn On**.
+3. Pick a starter or type what you need. The menu beside the title switches between Claude Sonnet, Opus and Haiku.
+
+### From another assistant
+
+1. **Settings ▸ AI Assistant → Remote control ON.**
+2. Under **Connect another assistant**, pick yours and copy the line it shows:
+   - **Claude Code:** `claude mcp add -s user anthem /Applications/Anthem.app/Contents/MacOS/anthem-mcp`
+   - **Codex:** `codex mcp add anthem -- /Applications/Anthem.app/Contents/MacOS/anthem-mcp`
+   - **Antigravity:** `agy mcp add anthem /Applications/Anthem.app/Contents/MacOS/anthem-mcp`
+   - **Gemini CLI:** `gemini mcp add -s user anthem /Applications/Anthem.app/Contents/MacOS/anthem-mcp` (start it in a folder you trust)
    - **Claude Desktop:** add to `~/Library/Application Support/Claude/claude_desktop_config.json`, then restart Claude:
      ```json
      { "mcpServers": { "anthem": { "command": "/Applications/Anthem.app/Contents/MacOS/anthem-mcp" } } }
      ```
-4. Keep Anthem **running** while you chat. Test it: *"Look at my Anthem overview."*
+3. Keep Anthem **running** while you chat. Test it: *"Look at my Anthem overview."*
+
+What an assistant reads goes to the company behind it: see [Privacy](../PRIVACY.md).
 
 ## 2. What to ask for
 
@@ -32,11 +46,13 @@ Ask Claude (or any MCP-capable assistant) to build your Sunday: songs, announcem
 - **Check before Sunday.** Ask it to *show you* each graphic and the finished plan; fix by talking ("bigger date, darker background").
 - **Safe edits.** Anthem backs up songs, decks and plans before an AI change (at most every 10 minutes, in Application Support ▸ Anthem ▸ Backups).
 - **Copyrighted lyrics.** Let it import published songs from Ultimate Guitar rather than writing them out from memory.
-- **Live screens.** Driving the projector is real and immediate; leave "go live" to the operator unless you ask.
+- **Live screens.** Changes are immediate once you click **Allow** in Anthem. You have 35 seconds to answer an outside assistant; after that nothing changes and you can ask again.
+- **Songs and slides** are added and edited without asking, so check them.
 
 ## 4. If it doesn't work
 
 - *"Anthem settings not found"* → open Anthem once on this Mac.
+- *"Claude Code isn't signed in"* → open Terminal and run `claude auth login`.
 - *Can't connect* → Anthem must be running with **Remote control ON**.
 - Graphic looks cut off → say so; it redraws it.
 - Still stuck → [open an issue](https://github.com/Rtnkr/anthem/issues/new/choose).
